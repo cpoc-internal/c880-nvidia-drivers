@@ -13,7 +13,7 @@ network:
         enp23s0f1np1:
             mtu: 9216
             addresses:
-            - 192.168.200.31/24
+            - 192.168.200.51/24
             nameservers:
                 addresses:
                 - 192.168.200.1
@@ -24,7 +24,7 @@ network:
         enp57s0f1np1:
             mtu: 9216
             addresses:
-            - 192.168.200.32/24
+            - 192.168.200.52/24
             nameservers:
                 addresses:
                 - 192.168.200.1
@@ -35,7 +35,7 @@ network:
         enp95s0f1np1:
             mtu: 9216
             addresses:
-            - 192.168.200.33/24
+            - 192.168.200.53/24
             nameservers:
                 addresses:
                 - 192.168.200.1
@@ -46,7 +46,7 @@ network:
         enp112s0f1np1:
             mtu: 9216
             addresses:
-            - 192.168.200.34/24
+            - 192.168.200.54/24
             nameservers:
                 addresses:
                 - 192.168.200.1
@@ -57,7 +57,7 @@ network:
         enp151s0f1np1:
             mtu: 9216
             addresses:
-            - 192.168.200.35/24
+            - 192.168.200.55/24
             nameservers:
                 addresses:
                 - 192.168.200.1
@@ -68,7 +68,7 @@ network:
         enp185s0f1np1:
             mtu: 9216
             addresses:
-            - 192.168.200.36/24
+            - 192.168.200.56/24
             nameservers:
                 addresses:
                 - 192.168.200.1
@@ -79,7 +79,7 @@ network:
         enp220s0f1np1:
             mtu: 9216
             addresses:
-            - 192.168.200.37/24
+            - 192.168.200.57/24
             nameservers:
                 addresses:
                 - 192.168.200.1
@@ -90,7 +90,7 @@ network:
         enp237s0f1np1:
             mtu: 9216
             addresses:
-            - 192.168.200.38/24
+            - 192.168.200.58/24
             nameservers:
                 addresses:
                 - 192.168.200.1
@@ -100,7 +100,7 @@ network:
         enp83s0f0np0:
             mtu: 9216
             addresses:
-            - 10.10.0.30/24
+            - 10.10.0.50/24
             routes:
                 - to: 10.10.0.0/24
                   via: 10.10.0.1
@@ -108,21 +108,21 @@ network:
         enp83s0f1np1:
             mtu: 9216
             addresses:
-            - 10.10.0.31/24
+            - 10.10.0.51/24
             routes:
                 - to: 10.10.0.0/24
                   via: 10.10.0.1
         enp204s0f0np0:
             mtu: 9216
             addresses:
-            - 10.10.0.32/24
+            - 10.10.0.52/24
             routes:
                 - to: 10.10.0.0/24
                   via: 10.10.0.1
         enp204s0f1np1:
             mtu: 9216
             addresses:
-            - 10.10.0.33/24
+            - 10.10.0.53/24
             routes:
                 - to: 10.10.0.0/24
                   via: 10.10.0.1
